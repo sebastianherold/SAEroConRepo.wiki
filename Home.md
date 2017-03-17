@@ -9,3 +9,5 @@ At its current stage, this repository and the attached wiki is mainly thought as
 If you are interested in contributing to the SAEroConRepo, please contact us!
 
 The SAEroCon is managed by Karlstad University and Lero - The Irish Software Research Centre.
+
+[Test](README.md)

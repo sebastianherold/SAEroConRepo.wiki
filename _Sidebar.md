@@ -1,1 +1,1 @@
-[Available Systems](master/systems)
+[Available Systems](../systems)

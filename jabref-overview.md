@@ -10,4 +10,4 @@ The following architectural models are available:
 
 The link below refers to the top-level directory in the repository in which different versions of JabRef are stored. You can download/checkout one or more different versions from there, depending on the requirements of the architecture model you are interested in.
 
-[JabRef implementations](../blob/master/systems/JabRef)
+[JabRef implementations](../blob/master/systems/JabRef/sources)

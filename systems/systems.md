@@ -1,3 +1,3 @@
 # The Available Systems
 
-* [JabRef](JabRef)
+* [JabRef](JabRef/system-overview.md)

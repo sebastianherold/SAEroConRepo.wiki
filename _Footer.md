@@ -1,0 +1,1 @@
+The SAEroCon repository is managed by Karlstad University and Lero - The Irish Software Research Centre.

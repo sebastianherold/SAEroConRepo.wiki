@@ -4,7 +4,7 @@ Description: This is a generic, tool-independent mapping between architectural m
 
 * ID: JabRef-3.5-0003
 * System: JabRef
-* Source version: \[3.5\]
+* Source version: [\[3.5\]](../blob/master/systems/jabref/sources/3.5)
 * Created by: Sebastian Herold
 * Time of creation: Mar 17, 2017
 * Validation: Created by system expert, or based on direct transformation of a similar model created by system experts. 

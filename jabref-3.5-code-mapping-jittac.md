@@ -1,6 +1,6 @@
 Description: This is JITTAC model of architectural modules and their mapping to source code based on the [HUSACCT model of JabRef 3.5](jabref-3.5-code-mapping-husacct).
 
-* ID: JabRef-3.5-0002
+* ID: [JabRef-3.5-0002](../blob/master/systems/jabref/architectures/JabRef-3.5-0002)
 * System: JabRef
 * Source version: [\[3.5\]](../blob/master/systems/jabref/sources/3.5)
 * Created by: Sebastian Herold

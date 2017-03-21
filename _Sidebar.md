@@ -1,1 +1,1 @@
-[Available Systems](../blob/master/systems)
+[Available Systems](systems)

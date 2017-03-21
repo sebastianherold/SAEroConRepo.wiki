@@ -1,0 +1,10 @@
+Description: This is a HUSACCT model of architectural modules and their mapping to source code.
+
+* ID: JabRef-3.5-0002
+* System: JabRef
+* Source version: [3.5]
+* Created by: Leo Pruijt and Tobias Diez
+* Time of creation: Nov 29, 2016
+* Validation: Created by system expert, or based on direct transformation of a similar model created by system experts.
+
+Details: This mapping is based on the interactive sessions with Tobias Diez from the JabRef project conducted during the 3rd SAEroCon workshop on Nov 28-29, 2016, in Copenhagen.

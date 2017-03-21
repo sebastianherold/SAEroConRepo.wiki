@@ -1,6 +1,6 @@
-Description: This is a HUSACCT model of architectural modules and their mapping to source code.
+Description: This is an export of an HUSACCT model, specifying the architectural modules and their mapping to source code.
 
-* ID: JabRef-3.7-0001
+* ID: [JabRef-3.7-0001](../blob/master/systems/JabRef/architectures/JabRef-3.7-0001)
 * System: JabRef
 * Source version: [\[3.7\]](../blob/master/systems/JabRef/sources/3.7)
 * Created by: Leo Pruijt and Tobias Diez

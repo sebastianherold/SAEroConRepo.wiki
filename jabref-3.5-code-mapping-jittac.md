@@ -2,7 +2,7 @@ Description: This is JITTAC model of architectural modules and their mapping to 
 
 * ID: JabRef-3.5-0002
 * System: JabRef
-* Source version: [3.5]
+* Source version: [\[3.5\]](../blob/master/systems/jabref/sources/3.5)
 * Created by: Sebastian Herold
 * Time of creation: Nov 29, 2016
 * Validation: Created by system expert, or based on direct transformation of a similar model created by system experts.

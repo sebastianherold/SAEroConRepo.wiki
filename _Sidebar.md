@@ -6,6 +6,6 @@
 
 [Other Helpful Information](help)
 
-["Repo Wishlist" from SAEroCon 2016](repo-input)
+["Repo Wishlist" from SAEroCon 2016](../blob/master/misc/SAEroCon2016)
 
 [Contact](contact)
